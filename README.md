@@ -16,7 +16,7 @@ The pictures are the unit's screen with speedlock on it, taken in an emulator th
 
 | What is on the unit | Tracks 1 to 4 | Tracks 5 to 8 |
 | --- | --- | --- |
-| `8 tracks` **14** or later (the version that offers its maps to other packs: [open-field-packs#16](https://github.com/LaP0573/open-field-packs/pull/16), not yet merged) | Locked | **Locked too**, with the same undo |
+| `8 tracks` **14** or later (the version that offers its maps to other packs, merged in open-field-packs: [#16](https://github.com/LaP0573/open-field-packs/pull/16)) | Locked | **Locked too**, with the same undo |
 | `8 tracks` 13 or earlier (the listed one today) | Locked | Never touched. When a clip stands on tracks 5 to 8, the lock **refuses** (`CAN'T LOCK / 5-8 IN USE`) and changes nothing, because tracks 1 to 4 would move away from them |
 | No `8 tracks` | Locked | Not there, so not looked at |
 
