@@ -1,0 +1,19 @@
+# speedlock listening: tape 6 played at -3 from the loop's start, locked, played at +0 from the loop's start
+15000 shot k00
+15200 press 4
+17000 turn 2 -5
+18000 press 35
+18500 press 35
+19000 press 34
+31000 press 35
+31500 press 35
+33000 down 63
+34200 up 63
+35000 shot k01-ask
+35500 press 56
+185000 shot k02-locked
+185500 press 35
+186000 press 35
+187000 press 34
+199000 press 35
+200000 shot zz-last

@@ -1,0 +1,50 @@
+# speedlock 6 without 8 tracks 14: takes on tracks 1 and 2 of an empty tape, a lock at +3 (tracks 1-4), undo, redo;
+# then a take on track 5 (tape held + T1) and a second lock: with 8 tracks 13 it must refuse (5-8 IN USE).
+15000 shot a00
+15200 press 4
+16000 press 6
+17000 down 33
+17300 press 34
+21300 up 33
+21400 press 35
+23000 press 7
+24000 down 33
+24300 press 34
+28300 up 33
+28400 press 35
+30000 press 34
+33000 press 35
+34000 turn 2 10
+36000 shot a01
+36500 down 63
+37700 up 63
+38500 shot a02-popup
+39000 press 56
+40000 shot a03-working
+120000 shot a04-locked
+125000 down 4
+125200 press 36
+125400 up 4
+130000 shot a05-undo
+133000 down 4
+133200 press 37
+133400 up 4
+138000 shot a06-redo
+140000 down 4
+140100 press 6
+140200 up 4
+141500 shot a07-track5
+142000 down 33
+142300 press 34
+146300 up 33
+146400 press 35
+148000 turn 2 -7
+150000 down 63
+151200 up 63
+152000 shot a08-popup2
+152500 press 56
+155000 shot a09-answer
+160000 shot a10
+162000 press 34
+166000 press 35
+168000 shot zz-last

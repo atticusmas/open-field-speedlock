@@ -1,0 +1,54 @@
+{
+  "about": "speedlock: locks in the tape's varispeed. On TE's tape screen hold the grey encoder down: a popup in TE's look asks to lock the speed (lock speed +3 / to 142.7 bpm?); a second grey click does it. Every track's audio is played through TE's own resampler at the tape's speed and written back onto the same tape, into chunks no undo record holds; then, in one step under TE's tape lock, TE's own snapshot (its undo point), the new chunks through TE's map setter, the clips and the loop moved with the audio, the tempo the old one times the speed (to 0.1 BPM, an even bar as TE's setter makes it), the speed +0. At +0 the tape sounds as it did. TE's undo takes it back, redo gives it again. A journal in the pack's folder finishes or takes back a lock a power cut caught between TE's two files. Refuses (TE's words) while the tape plays or records, in the disk mode, at +0, outside 40..220 BPM, past six minutes, with too few free chunks, with tracks 5-8 in use and no 8 tracks 14 (with 8 tracks 14 they are locked too). One place of the firmware: the main loop's call of TE's tape service (profile.json). Rewrites tape audio: tried on a unit.",
+  "name": "speedlock",
+  "version": 6,
+  "interface": 1,
+  "build": "speedlock",
+  "sources": [
+    "speedlock/speedlock.cpp",
+    "speedlock/speedlock_table.s",
+    "speedlock/speedlock_card.s",
+    "speedlock/speedlock_pictures.s"
+  ],
+  "works_with": [
+    {
+      "name": "8 tracks",
+      "interface": 2,
+      "needed": false
+    }
+  ],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "speedlock-page.svg",
+      "file": "speedlock/speedlock-page.svg.make"
+    }
+  ],
+  "card": {
+    "level": 6,
+    "frame": "speedlock_frame",
+    "pick": null,
+    "pictures": true,
+    "input": "speedlock_input",
+    "folders": [
+      {
+        "name": "speedlock",
+        "place": "speedlock",
+        "shown": false
+      }
+    ],
+    "asks": [
+      {
+        "kind": "memory",
+        "name": "speedlock",
+        "bytes": 799744,
+        "align": 32
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

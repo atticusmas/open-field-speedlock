@@ -1,0 +1,9 @@
+{
+ "about": "The size and SHA-256 speedlock.pack must have. build.py holds each build to them; build.py --update writes them anew.",
+ "files": {
+  "speedlock.pack": {
+   "bytes": 46035,
+   "sha256": "d18faeb40e507584a85aa1d846d13e4ad35746f49f0e50a33142fb563090cde9"
+  }
+ }
+}

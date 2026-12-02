@@ -1,0 +1,17 @@
+# speedlock 6 on tape 6, which holds takes on tracks 5 and 8: speed turned, the grey knob held, a click.
+15000 shot b00
+15200 press 4
+17000 press 34
+20000 press 35
+22000 turn 2 -5
+26000 shot b01
+26500 down 63
+27700 up 63
+28500 shot b02-popup
+29000 press 56
+31000 shot b03-answer
+38000 shot b04
+240000 shot b05
+242000 press 34
+247000 press 35
+249000 shot zz-last

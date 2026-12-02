@@ -1,0 +1,40 @@
+{
+ "schema": 2,
+ "id": "op1f-1.7.3-speedlock",
+ "device": "OP-1 Field",
+ "firmware_version": "1.7.3+0",
+ "cpu": "bf703",
+ "about": [
+  "The one place where the pack `speedlock` (version 6) changes OS 1.7.3+0 of the OP-1 Field. No byte of the firmware is in this file.",
+  "What stands there and why our function may stand in it: the entry below and speedlock.cpp. Sum from open-field's tools/place_sum.py on the author's own copy of OS 1.7.3+0 (stock_sha256 below)."
+ ],
+ "stock_sha256": "d134eb1ac7ad88e8370d988329cd5d7419f016005b1d269034f9cf7166fad0ec",
+ "stock_bytes": 2079016,
+ "module_base": "0x8d2e4234",
+ "reserved_bytes": 2097152,
+ "patches": [
+  {
+   "address": "0x8c0b2da0",
+   "length": 8,
+   "sum": "0x0fbb3a80",
+   "group": "speedlock",
+   "name": "In the main loop (0x8c0b2d10), the 8-byte call of TE's tape service (0x8f01f6b8) made with R0 = 0 on every pass, before TE's edit dispatcher; nothing after it reads what it answers."
+  }
+ ],
+ "image": [],
+ "tables": [
+  {
+   "file": "speedlock/speedlock_table.s",
+   "part": "speedlock",
+   "symbol": "op1f_boot_table",
+   "entries": [
+    {
+     "address": "0x8c0b2da0",
+     "form": "call",
+     "target": "speedlock_service",
+     "does": "Makes TE's call of its tape service as it was, then one step of the lock's own (the plan, one chunk of the render, the switch, a follow of TE's undo, a recovery), on the thread where TE runs its edits and its tape service."
+    }
+   ]
+  }
+ ]
+}

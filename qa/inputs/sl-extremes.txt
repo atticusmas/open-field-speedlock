@@ -1,0 +1,159 @@
+# speedlock at TE's top speed, its bottom speed, and a low speed a little above it (a lock, then undo)
+15000 press 4
+16500 turn 2 4
+16620 turn 2 4
+16740 turn 2 4
+16860 turn 2 4
+16980 turn 2 4
+17100 turn 2 4
+17220 turn 2 4
+17340 turn 2 4
+17460 turn 2 4
+17580 turn 2 4
+17700 turn 2 4
+17820 turn 2 4
+17940 turn 2 4
+18060 turn 2 4
+18180 turn 2 4
+18300 turn 2 4
+18420 turn 2 4
+18540 turn 2 4
+18660 turn 2 4
+18780 turn 2 4
+18900 turn 2 4
+19020 turn 2 4
+19140 turn 2 4
+19260 turn 2 4
+19380 turn 2 4
+19500 turn 2 4
+19620 turn 2 4
+19740 turn 2 4
+19860 turn 2 4
+19980 turn 2 4
+20100 turn 2 4
+20220 turn 2 4
+20340 turn 2 4
+20460 turn 2 4
+20580 turn 2 4
+20700 turn 2 4
+20820 turn 2 4
+20940 turn 2 4
+21060 turn 2 4
+21180 turn 2 4
+21300 shot e1-top
+22100 down 63
+23300 up 63
+23800 shot e1-top-ask
+24200 press 56
+25700 shot e1-top-ans
+29700 turn 2 -4
+29820 turn 2 -4
+29940 turn 2 -4
+30060 turn 2 -4
+30180 turn 2 -4
+30300 turn 2 -4
+30420 turn 2 -4
+30540 turn 2 -4
+30660 turn 2 -4
+30780 turn 2 -4
+30900 turn 2 -4
+31020 turn 2 -4
+31140 turn 2 -4
+31260 turn 2 -4
+31380 turn 2 -4
+31500 turn 2 -4
+31620 turn 2 -4
+31740 turn 2 -4
+31860 turn 2 -4
+31980 turn 2 -4
+32100 turn 2 -4
+32220 turn 2 -4
+32340 turn 2 -4
+32460 turn 2 -4
+32580 turn 2 -4
+32700 turn 2 -4
+32820 turn 2 -4
+32940 turn 2 -4
+33060 turn 2 -4
+33180 turn 2 -4
+33300 turn 2 -4
+33420 turn 2 -4
+33540 turn 2 -4
+33660 turn 2 -4
+33780 turn 2 -4
+33900 turn 2 -4
+34020 turn 2 -4
+34140 turn 2 -4
+34260 turn 2 -4
+34380 turn 2 -4
+34500 turn 2 -4
+34620 turn 2 -4
+34740 turn 2 -4
+34860 turn 2 -4
+34980 turn 2 -4
+35100 turn 2 -4
+35220 turn 2 -4
+35340 turn 2 -4
+35460 turn 2 -4
+35580 turn 2 -4
+35700 turn 2 -4
+35820 turn 2 -4
+35940 turn 2 -4
+36060 turn 2 -4
+36180 turn 2 -4
+36300 turn 2 -4
+36420 turn 2 -4
+36540 turn 2 -4
+36660 turn 2 -4
+36780 turn 2 -4
+36900 turn 2 -4
+37020 turn 2 -4
+37140 turn 2 -4
+37260 turn 2 -4
+37380 turn 2 -4
+37500 turn 2 -4
+37620 turn 2 -4
+37740 turn 2 -4
+37860 turn 2 -4
+37980 turn 2 -4
+38100 turn 2 -4
+38220 turn 2 -4
+38340 turn 2 -4
+38460 turn 2 -4
+38580 turn 2 -4
+38700 turn 2 -4
+38820 turn 2 -4
+38940 turn 2 -4
+39060 turn 2 -4
+39180 turn 2 -4
+39300 shot e2-bottom
+40100 down 63
+41300 up 63
+41800 shot e2-bottom-ask
+42200 press 56
+43700 shot e2-bottom-ans
+47700 turn 2 4
+47820 turn 2 4
+47940 turn 2 4
+48060 turn 2 4
+48180 turn 2 4
+48300 turn 2 4
+48420 turn 2 4
+48540 turn 2 4
+48660 turn 2 4
+48780 turn 2 4
+48900 turn 2 4
+49020 turn 2 4
+49140 turn 2 4
+49260 turn 2 4
+49380 shot e3-low
+50180 down 63
+51380 up 63
+51880 shot e3-low-ask
+52280 press 56
+53780 shot e3-low-ans
+293780 down 4
+293980 press 36
+294180 up 4
+298180 shot e3-undo
+299680 shot zz-last
