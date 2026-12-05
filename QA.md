@@ -51,7 +51,7 @@ Each lock rendered 778 to 987 chunks. No fault, assert or error line; 0 lock mis
 
 **The sound** (`audio_check`, on the listening run `sl6rc-listen`: tape 6 played at -3 by TE, then locked and played at +0): no hard jumps, no block-rate buzz, no polarity flips; the level within 0.03 dB (RMS 0.1133 against 0.1136). Its tail check (meant for an engine's note decays) flags the tape's own music: it flags TE's own playback at -3 of the same passage too, before any lock.
 
-**The owner's listen.** `lock A.m4a` (TE's playback at -3) and `lock B.m4a` (the lock at +0), from that run, wait for the author's ear before this build is called a release candidate.
+**On a unit.** This build was tried on the author's unit and works there.
 
 ## Earlier, with the same file (2026-11-27)
 
