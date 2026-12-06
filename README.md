@@ -1,5 +1,7 @@
 # speedlock
 
+[![Ko-fi: tips welcome](https://img.shields.io/badge/Ko--fi-tips%20welcome-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/antinomicus)
+
 Locks in the tape's varispeed on the OP-1 Field. You found a speed you like with the grey knob (+3, say). speedlock makes it the tape's own: every track's audio is played through TE's own resampler at that speed and written back onto the same tape. The tempo becomes the old tempo times the speed, the speed goes back to +0, and the clips and the loop move with the audio. At +0 the tape then sounds as it did at +3. TE's own undo takes it back.
 
 speedlock is a pack for [open-field](https://github.com/LaP0573/open-field), on an OP-1 Field running **OS 1.7.3** (the original release, `1.7.3+0`).
